@@ -1,0 +1,18 @@
+# Arduino build output
+build/
+*.hex
+*.elf
+
+# Python
+__pycache__/
+*.pyc
+
+# EAGLE backups / previews
+*.b#*
+*.s#*
+*.l#*
+__Previews/
+
+# OS
+.DS_Store
+Thumbs.db
