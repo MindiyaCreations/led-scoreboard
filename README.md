@@ -1,19 +1,23 @@
-# 🟩 RGB LED Scoreboard
+# 🟩 Ethernet LED Cricket Scoreboard
 
-> A network-controlled **RGB LED matrix scoreboard** built from WS2812 strips: an Arduino Mega reads display data over **Ethernet** and renders text and numbers through a **hand-built 5×7 font**, while a Python console on a laptop pushes live updates — team names, scores, overs and wickets for a **cricket scoreboard**, plus a scrolling advertising band.
+> An **8 ft × 4 ft Ethernet-controlled RGB LED cricket scoreboard** built for the **Ananda College Old Boys' Association (ACOBA), East Coast USA**. An Arduino Mega reads display data over **Ethernet** and renders text and numbers through a **hand-built 5×7 font** on WS2812 panels, while a Python console pushes live updates — team names, scores, overs and wickets — plus a scrolling advertising band. **I led the project and developed the custom driver PCB and control software.**
+
+![Role](https://img.shields.io/badge/Role-Project_Lead_%7C_PCB_%7C_Control_Software-8A2BE2) ![Build](https://img.shields.io/badge/8_ft_×_4_ft-LED_Scoreboard-informational) ![For](https://img.shields.io/badge/For-Ananda_College_OBA_(East_Coast_USA)-8A1538)
 
 ![Platform](https://img.shields.io/badge/Arduino_Mega_2560-ATmega2560-00979D) ![LEDs](https://img.shields.io/badge/WS2812_RGB_%2B_FastLED-blue) ![Link](https://img.shields.io/badge/Ethernet-ENC28J60_%2F_EtherCard-blue) ![Host](https://img.shields.io/badge/Python_Console-TCP-3776AB) ![Font](https://img.shields.io/badge/Custom_5×7_Font-informational) ![PCB](https://img.shields.io/badge/EAGLE_PCB-custom-informational)
 
 <p align="center">
-  <img src="images/scoreboard_sample.png" alt="Scoreboard rendering a cricket score in the custom font" width="720"><br>
-  <em>A cricket score rendered in the scoreboard's own 5×7 font (preview generated from the project's font data).</em>
+  <img src="images/scoreboard_sample.png" alt="A live cricket frame on the scoreboard — team, score, overs and an ad line" width="760"><br>
+  <em>A live cricket frame — team, score, overs and the scrolling ad band — rendered through the scoreboard's own 5×7 font and <code>setDisplay</code> layout pipeline.</em>
 </p>
 
 ---
 
 ## Overview
 
-This is a **large RGB dot-matrix display** driven by addressable WS2812 LED strips, laid out as a **7-pixel-tall canvas 252 columns wide** and split into three regions:
+Built for the **Ananda College Old Boys' Association, East Coast USA**, this is an **8 ft × 4 ft** RGB dot-matrix display driven by addressable WS2812 LED strips. I **led the project end to end** — designing the **custom driver PCB** and writing both the **on-board firmware and the laptop control software**.
+
+The display is a **7-pixel-tall canvas 252 columns wide**, split into three regions:
 
 | Region | Width (px) | Purpose |
 |---|---|---|
