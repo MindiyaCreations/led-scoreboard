@@ -7,8 +7,8 @@
 ![Platform](https://img.shields.io/badge/Arduino_Mega_2560-ATmega2560-00979D) ![LEDs](https://img.shields.io/badge/WS2812_RGB_%2B_FastLED-blue) ![Link](https://img.shields.io/badge/Ethernet-ENC28J60_%2F_EtherCard-blue) ![Host](https://img.shields.io/badge/Python_Console-TCP-3776AB) ![Font](https://img.shields.io/badge/Custom_5×7_Font-informational) ![PCB](https://img.shields.io/badge/EAGLE_PCB-custom-informational)
 
 <p align="center">
-  <img src="images/scoreboard_sample.png" alt="A live cricket frame on the scoreboard — team, score, overs and an ad line" width="760"><br>
-  <em>A live cricket frame — team, score, overs and the scrolling ad band — rendered through the scoreboard's own 5×7 font and <code>setDisplay</code> layout pipeline.</em>
+  <img src="images/scoreboard_sample.gif" alt="A live cricket frame on the scoreboard — teams, score, overs and a scrolling ad line" width="760"><br>
+  <em>A live cricket frame (THOMIANS v ROYAL) with the ad band scrolling — team names, scores and overs rendered through the scoreboard's own 5×7 font, with the field labels silk-screened on the board face.</em>
 </p>
 
 ---
